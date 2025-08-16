@@ -1,0 +1,22 @@
+{
+  "references": [
+    {
+      "path": "../../packages/ui"
+    },
+    {
+      "path": "../../packages/typescript-config"
+    },
+    {
+      "path": "../../packages/eslint-config"
+    },
+  ],
+  "compilerOptions": {
+    "noEmit": true,
+    "paths": {
+      "~/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "extends": "@repo/typescript-config/tsconfig.react.json",
+}
