@@ -25,6 +25,11 @@ function App() {
               iOS Slider
             </Link>
           </li>
+          <li>
+            <Link to='/animated-toast' className='text-sky-400 underline'>
+              Animated Toast
+            </Link>
+          </li>
         </ul>
       </nav>
     </div>

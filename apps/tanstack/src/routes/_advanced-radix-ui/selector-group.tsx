@@ -2,7 +2,7 @@ import { RadioGroup } from '@repo/ui/components/radio-group'
 import { createFileRoute } from '@tanstack/react-router'
 import { useState } from 'react'
 
-export const Route = createFileRoute('/selector-group')({
+export const Route = createFileRoute('/_advanced-radix-ui/selector-group')({
   component: RouteComponent
 })
 

@@ -9,89 +9,92 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SwitchRouteImport } from './routes/switch'
-import { Route as SelectorGroupRouteImport } from './routes/selector-group'
-import { Route as IosSliderRouteImport } from './routes/ios-slider'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdvancedRadixUiSwitchRouteImport } from './routes/_advanced-radix-ui/switch'
+import { Route as AdvancedRadixUiSelectorGroupRouteImport } from './routes/_advanced-radix-ui/selector-group'
+import { Route as AdvancedRadixUiIosSliderRouteImport } from './routes/_advanced-radix-ui/ios-slider'
+import { Route as AdvancedRadixUiAnimatedToastRouteImport } from './routes/_advanced-radix-ui/animated-toast'
 
-const SwitchRoute = SwitchRouteImport.update({
-  id: '/switch',
-  path: '/switch',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SelectorGroupRoute = SelectorGroupRouteImport.update({
-  id: '/selector-group',
-  path: '/selector-group',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const IosSliderRoute = IosSliderRouteImport.update({
-  id: '/ios-slider',
-  path: '/ios-slider',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdvancedRadixUiSwitchRoute = AdvancedRadixUiSwitchRouteImport.update({
+  id: '/_advanced-radix-ui/switch',
+  path: '/switch',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdvancedRadixUiSelectorGroupRoute =
+  AdvancedRadixUiSelectorGroupRouteImport.update({
+    id: '/_advanced-radix-ui/selector-group',
+    path: '/selector-group',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AdvancedRadixUiIosSliderRoute =
+  AdvancedRadixUiIosSliderRouteImport.update({
+    id: '/_advanced-radix-ui/ios-slider',
+    path: '/ios-slider',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AdvancedRadixUiAnimatedToastRoute =
+  AdvancedRadixUiAnimatedToastRouteImport.update({
+    id: '/_advanced-radix-ui/animated-toast',
+    path: '/animated-toast',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/ios-slider': typeof IosSliderRoute
-  '/selector-group': typeof SelectorGroupRoute
-  '/switch': typeof SwitchRoute
+  '/animated-toast': typeof AdvancedRadixUiAnimatedToastRoute
+  '/ios-slider': typeof AdvancedRadixUiIosSliderRoute
+  '/selector-group': typeof AdvancedRadixUiSelectorGroupRoute
+  '/switch': typeof AdvancedRadixUiSwitchRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/ios-slider': typeof IosSliderRoute
-  '/selector-group': typeof SelectorGroupRoute
-  '/switch': typeof SwitchRoute
+  '/animated-toast': typeof AdvancedRadixUiAnimatedToastRoute
+  '/ios-slider': typeof AdvancedRadixUiIosSliderRoute
+  '/selector-group': typeof AdvancedRadixUiSelectorGroupRoute
+  '/switch': typeof AdvancedRadixUiSwitchRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/ios-slider': typeof IosSliderRoute
-  '/selector-group': typeof SelectorGroupRoute
-  '/switch': typeof SwitchRoute
+  '/_advanced-radix-ui/animated-toast': typeof AdvancedRadixUiAnimatedToastRoute
+  '/_advanced-radix-ui/ios-slider': typeof AdvancedRadixUiIosSliderRoute
+  '/_advanced-radix-ui/selector-group': typeof AdvancedRadixUiSelectorGroupRoute
+  '/_advanced-radix-ui/switch': typeof AdvancedRadixUiSwitchRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/ios-slider' | '/selector-group' | '/switch'
+  fullPaths:
+    | '/'
+    | '/animated-toast'
+    | '/ios-slider'
+    | '/selector-group'
+    | '/switch'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/ios-slider' | '/selector-group' | '/switch'
-  id: '__root__' | '/' | '/ios-slider' | '/selector-group' | '/switch'
+  to: '/' | '/animated-toast' | '/ios-slider' | '/selector-group' | '/switch'
+  id:
+    | '__root__'
+    | '/'
+    | '/_advanced-radix-ui/animated-toast'
+    | '/_advanced-radix-ui/ios-slider'
+    | '/_advanced-radix-ui/selector-group'
+    | '/_advanced-radix-ui/switch'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  IosSliderRoute: typeof IosSliderRoute
-  SelectorGroupRoute: typeof SelectorGroupRoute
-  SwitchRoute: typeof SwitchRoute
+  AdvancedRadixUiAnimatedToastRoute: typeof AdvancedRadixUiAnimatedToastRoute
+  AdvancedRadixUiIosSliderRoute: typeof AdvancedRadixUiIosSliderRoute
+  AdvancedRadixUiSelectorGroupRoute: typeof AdvancedRadixUiSelectorGroupRoute
+  AdvancedRadixUiSwitchRoute: typeof AdvancedRadixUiSwitchRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/switch': {
-      id: '/switch'
-      path: '/switch'
-      fullPath: '/switch'
-      preLoaderRoute: typeof SwitchRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/selector-group': {
-      id: '/selector-group'
-      path: '/selector-group'
-      fullPath: '/selector-group'
-      preLoaderRoute: typeof SelectorGroupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ios-slider': {
-      id: '/ios-slider'
-      path: '/ios-slider'
-      fullPath: '/ios-slider'
-      preLoaderRoute: typeof IosSliderRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/': {
       id: '/'
       path: '/'
@@ -99,14 +102,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_advanced-radix-ui/switch': {
+      id: '/_advanced-radix-ui/switch'
+      path: '/switch'
+      fullPath: '/switch'
+      preLoaderRoute: typeof AdvancedRadixUiSwitchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_advanced-radix-ui/selector-group': {
+      id: '/_advanced-radix-ui/selector-group'
+      path: '/selector-group'
+      fullPath: '/selector-group'
+      preLoaderRoute: typeof AdvancedRadixUiSelectorGroupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_advanced-radix-ui/ios-slider': {
+      id: '/_advanced-radix-ui/ios-slider'
+      path: '/ios-slider'
+      fullPath: '/ios-slider'
+      preLoaderRoute: typeof AdvancedRadixUiIosSliderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_advanced-radix-ui/animated-toast': {
+      id: '/_advanced-radix-ui/animated-toast'
+      path: '/animated-toast'
+      fullPath: '/animated-toast'
+      preLoaderRoute: typeof AdvancedRadixUiAnimatedToastRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  IosSliderRoute: IosSliderRoute,
-  SelectorGroupRoute: SelectorGroupRoute,
-  SwitchRoute: SwitchRoute,
+  AdvancedRadixUiAnimatedToastRoute: AdvancedRadixUiAnimatedToastRoute,
+  AdvancedRadixUiIosSliderRoute: AdvancedRadixUiIosSliderRoute,
+  AdvancedRadixUiSelectorGroupRoute: AdvancedRadixUiSelectorGroupRoute,
+  AdvancedRadixUiSwitchRoute: AdvancedRadixUiSwitchRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

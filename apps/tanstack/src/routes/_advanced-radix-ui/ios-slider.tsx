@@ -2,7 +2,7 @@ import { Slider } from '@repo/ui/components/slider'
 import { createFileRoute } from '@tanstack/react-router'
 import { useState } from 'react'
 
-export const Route = createFileRoute('/ios-slider')({
+export const Route = createFileRoute('/_advanced-radix-ui/ios-slider')({
   component: RouteComponent
 })
 

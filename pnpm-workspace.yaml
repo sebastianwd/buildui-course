@@ -40,6 +40,7 @@ catalog:
   '@tailwindcss/vite': ^4.1.11
   '@tanstack/react-query-devtools': ^5.84.2
   '@tanstack/react-router-with-query': ^1.130.17
+  motion: ^11.18.2
   server-only: ^0.0.1
   superjson: ^2.2.2
   vinxi: ^0.5.8

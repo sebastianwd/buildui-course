@@ -17,7 +17,6 @@
     "${configDir}/.turbo"
   ],
   "include": [
-    "${configDir}/*.mjs",
     "${configDir}/**/*.ts",
     "${configDir}/**/*.tsx"
   ]

@@ -2,7 +2,7 @@ import { Switch } from '@repo/ui/components/switch'
 import { createFileRoute } from '@tanstack/react-router'
 // import { useState } from 'react'
 
-export const Route = createFileRoute('/switch')({
+export const Route = createFileRoute('/_advanced-radix-ui/switch')({
   component: RouteComponent
 })
 
