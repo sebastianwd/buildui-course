@@ -7,10 +7,12 @@
     "./*": "./src/*.ts"
   },
   "peerDependencies": {
-    "zod": "catalog:"
+    "zod": "catalog:",
+    "chroma-js": "catalog:"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
-    "@repo/eslint-config": "workspace:*"
+    "@repo/eslint-config": "workspace:*",
+    "@types/chroma-js": "catalog:"
   }
 }

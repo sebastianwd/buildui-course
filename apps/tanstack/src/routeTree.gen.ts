@@ -10,6 +10,11 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as FramerMotionRecipesResizablePanelRouteImport } from './routes/_framer-motion-recipes/resizable-panel'
+import { Route as FramerMotionRecipesMultistepWizardRouteImport } from './routes/_framer-motion-recipes/multistep-wizard'
+import { Route as FramerMotionRecipesFixedHeaderRouteImport } from './routes/_framer-motion-recipes/fixed-header'
+import { Route as FramerMotionRecipesEmailClientRouteImport } from './routes/_framer-motion-recipes/email-client'
+import { Route as FramerMotionRecipesCarouselRouteImport } from './routes/_framer-motion-recipes/carousel'
 import { Route as AdvancedRadixUiSwitchRouteImport } from './routes/_advanced-radix-ui/switch'
 import { Route as AdvancedRadixUiSelectorGroupRouteImport } from './routes/_advanced-radix-ui/selector-group'
 import { Route as AdvancedRadixUiIosSliderRouteImport } from './routes/_advanced-radix-ui/ios-slider'
@@ -20,6 +25,36 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FramerMotionRecipesResizablePanelRoute =
+  FramerMotionRecipesResizablePanelRouteImport.update({
+    id: '/_framer-motion-recipes/resizable-panel',
+    path: '/resizable-panel',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FramerMotionRecipesMultistepWizardRoute =
+  FramerMotionRecipesMultistepWizardRouteImport.update({
+    id: '/_framer-motion-recipes/multistep-wizard',
+    path: '/multistep-wizard',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FramerMotionRecipesFixedHeaderRoute =
+  FramerMotionRecipesFixedHeaderRouteImport.update({
+    id: '/_framer-motion-recipes/fixed-header',
+    path: '/fixed-header',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FramerMotionRecipesEmailClientRoute =
+  FramerMotionRecipesEmailClientRouteImport.update({
+    id: '/_framer-motion-recipes/email-client',
+    path: '/email-client',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FramerMotionRecipesCarouselRoute =
+  FramerMotionRecipesCarouselRouteImport.update({
+    id: '/_framer-motion-recipes/carousel',
+    path: '/carousel',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AdvancedRadixUiSwitchRoute = AdvancedRadixUiSwitchRouteImport.update({
   id: '/_advanced-radix-ui/switch',
   path: '/switch',
@@ -50,6 +85,11 @@ export interface FileRoutesByFullPath {
   '/ios-slider': typeof AdvancedRadixUiIosSliderRoute
   '/selector-group': typeof AdvancedRadixUiSelectorGroupRoute
   '/switch': typeof AdvancedRadixUiSwitchRoute
+  '/carousel': typeof FramerMotionRecipesCarouselRoute
+  '/email-client': typeof FramerMotionRecipesEmailClientRoute
+  '/fixed-header': typeof FramerMotionRecipesFixedHeaderRoute
+  '/multistep-wizard': typeof FramerMotionRecipesMultistepWizardRoute
+  '/resizable-panel': typeof FramerMotionRecipesResizablePanelRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -57,6 +97,11 @@ export interface FileRoutesByTo {
   '/ios-slider': typeof AdvancedRadixUiIosSliderRoute
   '/selector-group': typeof AdvancedRadixUiSelectorGroupRoute
   '/switch': typeof AdvancedRadixUiSwitchRoute
+  '/carousel': typeof FramerMotionRecipesCarouselRoute
+  '/email-client': typeof FramerMotionRecipesEmailClientRoute
+  '/fixed-header': typeof FramerMotionRecipesFixedHeaderRoute
+  '/multistep-wizard': typeof FramerMotionRecipesMultistepWizardRoute
+  '/resizable-panel': typeof FramerMotionRecipesResizablePanelRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -65,6 +110,11 @@ export interface FileRoutesById {
   '/_advanced-radix-ui/ios-slider': typeof AdvancedRadixUiIosSliderRoute
   '/_advanced-radix-ui/selector-group': typeof AdvancedRadixUiSelectorGroupRoute
   '/_advanced-radix-ui/switch': typeof AdvancedRadixUiSwitchRoute
+  '/_framer-motion-recipes/carousel': typeof FramerMotionRecipesCarouselRoute
+  '/_framer-motion-recipes/email-client': typeof FramerMotionRecipesEmailClientRoute
+  '/_framer-motion-recipes/fixed-header': typeof FramerMotionRecipesFixedHeaderRoute
+  '/_framer-motion-recipes/multistep-wizard': typeof FramerMotionRecipesMultistepWizardRoute
+  '/_framer-motion-recipes/resizable-panel': typeof FramerMotionRecipesResizablePanelRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -74,8 +124,23 @@ export interface FileRouteTypes {
     | '/ios-slider'
     | '/selector-group'
     | '/switch'
+    | '/carousel'
+    | '/email-client'
+    | '/fixed-header'
+    | '/multistep-wizard'
+    | '/resizable-panel'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/animated-toast' | '/ios-slider' | '/selector-group' | '/switch'
+  to:
+    | '/'
+    | '/animated-toast'
+    | '/ios-slider'
+    | '/selector-group'
+    | '/switch'
+    | '/carousel'
+    | '/email-client'
+    | '/fixed-header'
+    | '/multistep-wizard'
+    | '/resizable-panel'
   id:
     | '__root__'
     | '/'
@@ -83,6 +148,11 @@ export interface FileRouteTypes {
     | '/_advanced-radix-ui/ios-slider'
     | '/_advanced-radix-ui/selector-group'
     | '/_advanced-radix-ui/switch'
+    | '/_framer-motion-recipes/carousel'
+    | '/_framer-motion-recipes/email-client'
+    | '/_framer-motion-recipes/fixed-header'
+    | '/_framer-motion-recipes/multistep-wizard'
+    | '/_framer-motion-recipes/resizable-panel'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -91,6 +161,11 @@ export interface RootRouteChildren {
   AdvancedRadixUiIosSliderRoute: typeof AdvancedRadixUiIosSliderRoute
   AdvancedRadixUiSelectorGroupRoute: typeof AdvancedRadixUiSelectorGroupRoute
   AdvancedRadixUiSwitchRoute: typeof AdvancedRadixUiSwitchRoute
+  FramerMotionRecipesCarouselRoute: typeof FramerMotionRecipesCarouselRoute
+  FramerMotionRecipesEmailClientRoute: typeof FramerMotionRecipesEmailClientRoute
+  FramerMotionRecipesFixedHeaderRoute: typeof FramerMotionRecipesFixedHeaderRoute
+  FramerMotionRecipesMultistepWizardRoute: typeof FramerMotionRecipesMultistepWizardRoute
+  FramerMotionRecipesResizablePanelRoute: typeof FramerMotionRecipesResizablePanelRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -100,6 +175,41 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_framer-motion-recipes/resizable-panel': {
+      id: '/_framer-motion-recipes/resizable-panel'
+      path: '/resizable-panel'
+      fullPath: '/resizable-panel'
+      preLoaderRoute: typeof FramerMotionRecipesResizablePanelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_framer-motion-recipes/multistep-wizard': {
+      id: '/_framer-motion-recipes/multistep-wizard'
+      path: '/multistep-wizard'
+      fullPath: '/multistep-wizard'
+      preLoaderRoute: typeof FramerMotionRecipesMultistepWizardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_framer-motion-recipes/fixed-header': {
+      id: '/_framer-motion-recipes/fixed-header'
+      path: '/fixed-header'
+      fullPath: '/fixed-header'
+      preLoaderRoute: typeof FramerMotionRecipesFixedHeaderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_framer-motion-recipes/email-client': {
+      id: '/_framer-motion-recipes/email-client'
+      path: '/email-client'
+      fullPath: '/email-client'
+      preLoaderRoute: typeof FramerMotionRecipesEmailClientRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_framer-motion-recipes/carousel': {
+      id: '/_framer-motion-recipes/carousel'
+      path: '/carousel'
+      fullPath: '/carousel'
+      preLoaderRoute: typeof FramerMotionRecipesCarouselRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_advanced-radix-ui/switch': {
@@ -139,6 +249,13 @@ const rootRouteChildren: RootRouteChildren = {
   AdvancedRadixUiIosSliderRoute: AdvancedRadixUiIosSliderRoute,
   AdvancedRadixUiSelectorGroupRoute: AdvancedRadixUiSelectorGroupRoute,
   AdvancedRadixUiSwitchRoute: AdvancedRadixUiSwitchRoute,
+  FramerMotionRecipesCarouselRoute: FramerMotionRecipesCarouselRoute,
+  FramerMotionRecipesEmailClientRoute: FramerMotionRecipesEmailClientRoute,
+  FramerMotionRecipesFixedHeaderRoute: FramerMotionRecipesFixedHeaderRoute,
+  FramerMotionRecipesMultistepWizardRoute:
+    FramerMotionRecipesMultistepWizardRoute,
+  FramerMotionRecipesResizablePanelRoute:
+    FramerMotionRecipesResizablePanelRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

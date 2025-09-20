@@ -22,25 +22,30 @@
     "@tanstack/react-router-devtools": "catalog:",
     "@tanstack/react-start": "catalog:",
     "@tanstack/router-plugin": "catalog:",
+    "chroma-js": "catalog:",
     "lucide-react": "catalog:",
+    "motion": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
+    "react-use-measure": "^2.1.7",
     "superjson": "catalog:",
-    "motion": "catalog:",
     "tailwindcss": "catalog:",
+    "usehooks-ts": "catalog:",
     "vite-tsconfig-paths": "catalog:",
-    "zod": "catalog:",
-    "usehooks-ts": "catalog:"
+    "zod": "catalog:"
   },
   "devDependencies": {
+    "@iconify/react": "^6.0.2",
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "swd-eslint-config": "catalog:",
     "@testing-library/dom": "catalog:",
     "@testing-library/react": "catalog:",
+    "@types/chroma-js": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@vitejs/plugin-react": "catalog:",
+    "swd-eslint-config": "catalog:",
+    "tw-animate-css": "catalog:",
     "vite": "catalog:"
   }
 }

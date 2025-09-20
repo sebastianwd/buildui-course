@@ -30,6 +30,31 @@ function App() {
               Animated Toast
             </Link>
           </li>
+          <li>
+            <Link to='/multistep-wizard' className='text-sky-400 underline'>
+              Multistep Wizard
+            </Link>
+          </li>
+          <li>
+            <Link to='/email-client' className='text-sky-400 underline'>
+              Email Client
+            </Link>
+          </li>
+          <li>
+            <Link to='/fixed-header' className='text-sky-400 underline'>
+              Fixed Header
+            </Link>
+          </li>
+          <li>
+            <Link to='/carousel' className='text-sky-400 underline'>
+              Carousel
+            </Link>
+          </li>
+          <li>
+            <Link to='/resizable-panel' className='text-sky-400 underline'>
+              Resizable Panel
+            </Link>
+          </li>
         </ul>
       </nav>
     </div>
