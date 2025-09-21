@@ -15,6 +15,7 @@ import { Route as FramerMotionRecipesMultistepWizardRouteImport } from './routes
 import { Route as FramerMotionRecipesFixedHeaderRouteImport } from './routes/_framer-motion-recipes/fixed-header'
 import { Route as FramerMotionRecipesEmailClientRouteImport } from './routes/_framer-motion-recipes/email-client'
 import { Route as FramerMotionRecipesCarouselRouteImport } from './routes/_framer-motion-recipes/carousel'
+import { Route as FramerMotionRecipesCalendarRouteImport } from './routes/_framer-motion-recipes/calendar'
 import { Route as AdvancedRadixUiSwitchRouteImport } from './routes/_advanced-radix-ui/switch'
 import { Route as AdvancedRadixUiSelectorGroupRouteImport } from './routes/_advanced-radix-ui/selector-group'
 import { Route as AdvancedRadixUiIosSliderRouteImport } from './routes/_advanced-radix-ui/ios-slider'
@@ -55,6 +56,12 @@ const FramerMotionRecipesCarouselRoute =
     path: '/carousel',
     getParentRoute: () => rootRouteImport,
   } as any)
+const FramerMotionRecipesCalendarRoute =
+  FramerMotionRecipesCalendarRouteImport.update({
+    id: '/_framer-motion-recipes/calendar',
+    path: '/calendar',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AdvancedRadixUiSwitchRoute = AdvancedRadixUiSwitchRouteImport.update({
   id: '/_advanced-radix-ui/switch',
   path: '/switch',
@@ -85,6 +92,7 @@ export interface FileRoutesByFullPath {
   '/ios-slider': typeof AdvancedRadixUiIosSliderRoute
   '/selector-group': typeof AdvancedRadixUiSelectorGroupRoute
   '/switch': typeof AdvancedRadixUiSwitchRoute
+  '/calendar': typeof FramerMotionRecipesCalendarRoute
   '/carousel': typeof FramerMotionRecipesCarouselRoute
   '/email-client': typeof FramerMotionRecipesEmailClientRoute
   '/fixed-header': typeof FramerMotionRecipesFixedHeaderRoute
@@ -97,6 +105,7 @@ export interface FileRoutesByTo {
   '/ios-slider': typeof AdvancedRadixUiIosSliderRoute
   '/selector-group': typeof AdvancedRadixUiSelectorGroupRoute
   '/switch': typeof AdvancedRadixUiSwitchRoute
+  '/calendar': typeof FramerMotionRecipesCalendarRoute
   '/carousel': typeof FramerMotionRecipesCarouselRoute
   '/email-client': typeof FramerMotionRecipesEmailClientRoute
   '/fixed-header': typeof FramerMotionRecipesFixedHeaderRoute
@@ -110,6 +119,7 @@ export interface FileRoutesById {
   '/_advanced-radix-ui/ios-slider': typeof AdvancedRadixUiIosSliderRoute
   '/_advanced-radix-ui/selector-group': typeof AdvancedRadixUiSelectorGroupRoute
   '/_advanced-radix-ui/switch': typeof AdvancedRadixUiSwitchRoute
+  '/_framer-motion-recipes/calendar': typeof FramerMotionRecipesCalendarRoute
   '/_framer-motion-recipes/carousel': typeof FramerMotionRecipesCarouselRoute
   '/_framer-motion-recipes/email-client': typeof FramerMotionRecipesEmailClientRoute
   '/_framer-motion-recipes/fixed-header': typeof FramerMotionRecipesFixedHeaderRoute
@@ -124,6 +134,7 @@ export interface FileRouteTypes {
     | '/ios-slider'
     | '/selector-group'
     | '/switch'
+    | '/calendar'
     | '/carousel'
     | '/email-client'
     | '/fixed-header'
@@ -136,6 +147,7 @@ export interface FileRouteTypes {
     | '/ios-slider'
     | '/selector-group'
     | '/switch'
+    | '/calendar'
     | '/carousel'
     | '/email-client'
     | '/fixed-header'
@@ -148,6 +160,7 @@ export interface FileRouteTypes {
     | '/_advanced-radix-ui/ios-slider'
     | '/_advanced-radix-ui/selector-group'
     | '/_advanced-radix-ui/switch'
+    | '/_framer-motion-recipes/calendar'
     | '/_framer-motion-recipes/carousel'
     | '/_framer-motion-recipes/email-client'
     | '/_framer-motion-recipes/fixed-header'
@@ -161,6 +174,7 @@ export interface RootRouteChildren {
   AdvancedRadixUiIosSliderRoute: typeof AdvancedRadixUiIosSliderRoute
   AdvancedRadixUiSelectorGroupRoute: typeof AdvancedRadixUiSelectorGroupRoute
   AdvancedRadixUiSwitchRoute: typeof AdvancedRadixUiSwitchRoute
+  FramerMotionRecipesCalendarRoute: typeof FramerMotionRecipesCalendarRoute
   FramerMotionRecipesCarouselRoute: typeof FramerMotionRecipesCarouselRoute
   FramerMotionRecipesEmailClientRoute: typeof FramerMotionRecipesEmailClientRoute
   FramerMotionRecipesFixedHeaderRoute: typeof FramerMotionRecipesFixedHeaderRoute
@@ -212,6 +226,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FramerMotionRecipesCarouselRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_framer-motion-recipes/calendar': {
+      id: '/_framer-motion-recipes/calendar'
+      path: '/calendar'
+      fullPath: '/calendar'
+      preLoaderRoute: typeof FramerMotionRecipesCalendarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/_advanced-radix-ui/switch': {
       id: '/_advanced-radix-ui/switch'
       path: '/switch'
@@ -249,6 +270,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdvancedRadixUiIosSliderRoute: AdvancedRadixUiIosSliderRoute,
   AdvancedRadixUiSelectorGroupRoute: AdvancedRadixUiSelectorGroupRoute,
   AdvancedRadixUiSwitchRoute: AdvancedRadixUiSwitchRoute,
+  FramerMotionRecipesCalendarRoute: FramerMotionRecipesCalendarRoute,
   FramerMotionRecipesCarouselRoute: FramerMotionRecipesCarouselRoute,
   FramerMotionRecipesEmailClientRoute: FramerMotionRecipesEmailClientRoute,
   FramerMotionRecipesFixedHeaderRoute: FramerMotionRecipesFixedHeaderRoute,

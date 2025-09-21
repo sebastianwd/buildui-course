@@ -21,6 +21,8 @@
     "@types/react-dom": "catalog:"
   },
   "dependencies": {
+    "motion": "catalog:",
+    "react-use-measure": "catalog:",
     "radix-ui": "catalog:",
     "@tailwindcss/postcss": "catalog:",
     "class-variance-authority": "catalog:",

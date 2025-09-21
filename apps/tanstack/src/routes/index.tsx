@@ -55,6 +55,11 @@ function App() {
               Resizable Panel
             </Link>
           </li>
+          <li>
+            <Link to='/calendar' className='text-sky-400 underline'>
+              Calendar
+            </Link>
+          </li>
         </ul>
       </nav>
     </div>

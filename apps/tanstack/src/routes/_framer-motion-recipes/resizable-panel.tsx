@@ -1,7 +1,6 @@
 import { Icon } from '@iconify/react'
 import { createFileRoute } from '@tanstack/react-router'
 import { CheckIcon } from 'lucide-react'
-import type { Transition } from 'motion/react'
 import { AnimatePresence, motion, MotionConfig } from 'motion/react'
 import { createContext, useContext, useState } from 'react'
 import useMeasure from 'react-use-measure'

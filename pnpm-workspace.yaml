@@ -32,6 +32,7 @@ catalog:
   react-dom: ^19.1.1
   swd-eslint-config: 2.1.8
   prettier: ^3.6.2
+  react-use-measure: ^2.1.7
   tailwindcss: 4.1.11
   turbo: ^2.5.5
   typescript: 5.9.2

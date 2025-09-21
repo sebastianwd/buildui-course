@@ -1,4 +1,9 @@
 {
+  "include": [
+    "src",
+    "*.mjs",
+    "*.ts",
+  ],
   "extends": "@repo/typescript-config/tsconfig.react.json",
   "references": [
     {
