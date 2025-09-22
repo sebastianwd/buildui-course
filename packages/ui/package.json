@@ -10,6 +10,7 @@
   "scripts": {
     "ui:add": "pnpm dlx shadcn@latest add",
     "lint": "eslint src",
+    "build": "tsc --build",
     "tsc": "tsc --build"
   },
   "devDependencies": {
